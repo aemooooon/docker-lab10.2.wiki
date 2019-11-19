@@ -16,7 +16,7 @@ Paravirtualization does not need to simulate the hardware for the virtual machin
 * Advantages: good image portability, access hardware directly
 * Disadvantages: complex driver architecture, compatibility is limited by the vendors
 
-Xen could be both Full or Para depends on the hypervisor whether modified.
+Notes: Xen could be both Full or Para depends on the hypervisor whether modified.
 Operating system-level virtualization also knowns as “containerization”. 
 
 ## Hosted and bare-metal virtualization
@@ -38,20 +38,21 @@ Hosted hypervisor requires admins to install an OS on hardware first.
 3. A configuration file(vm01.cfg)
 
 ## VM images
-VM image, a reusable resource that we use to create virtual instances.
+VM image is a reusable resource that we use to create virtual instances.
 
 ## Dom0 and DomU guests
-* __Dom0__ Dom0 is a management interface that typically runs a Linux OS and works with the hypervisor and its guest domains. It started as soon as a Xen host is booted. It has direct access to the physical hardware and has native drivers for it. It then presents simplified abstract drivers to DomU guests.
+* __Dom0__ is a management interface that typically runs a Linux OS and works with the hypervisor and its guest domains. It started as soon as a Xen host is booted. It has direct access to the physical hardware and has native drivers for it. It then presents simplified abstract drivers to DomU guests.
 * __DomU__ is regular guests run in unprivileged domains.
 
 ## Networking for Xen guests
+
 
 ## Backend and frontend network drivers
 
 ## Bridged vs. routed networking
 
 ## Volumes
-
+Volume provides additional disk storage for guests(DomU), especially to create storage options not linked to a particular guest instance.
 
 # Managed cloud services
 
