@@ -169,7 +169,35 @@ As a task is a pretty atomic unit swarms use a bigger abstraction, called a serv
   - Cluster-level Logging
 
 ## Kubernetes pods
+A Pod is the basic execution unit of a Kubernetes application–the smallest and simplest unit in the Kubernetes object model that you create or deploy. A Pod represents processes running on your Cluster.
 
+A Pod encapsulates an application’s container (or, in some cases, multiple containers), storage resources, a unique network IP, and options that govern how the container(s) should run. A Pod represents a unit of deployment: a single instance of an application in Kubernetes, which might consist of either a single container or a small number of containers that are tightly coupled and that share resources.
+
+* Pods that run a single container
+* Pods that run multiple containers that need to work together
+
+Templates
+```yml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: kuard
+spec:
+  volumes:
+  - name: "kuard-data"
+    hostPath:
+      path: "/var/lib/kuard"
+  containers:
+    - image: gcr.io/kuar-demo/kuard-amd64:1
+      name: kuard
+      volumeMounts:
+        - mountPath: "/data"
+        name: "kuard-data"
+      ports:
+        - containerPort: 8080
+          name: http
+          protocol: TCP
+```
 
 ## Kubernetes service objects
 
