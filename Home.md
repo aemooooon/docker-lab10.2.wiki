@@ -29,3 +29,5 @@ Hosted hypervisor requires admins to install an OS on hardware first.
 * Advantages: better hardware compatibility
 * Disadvantages: worse performance than Bare-metal
 * Examples: VMware Workstation, VirtualBox
+
+## 3. Components that comprise a guest VM
