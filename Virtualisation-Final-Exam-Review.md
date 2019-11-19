@@ -86,14 +86,39 @@ The volume provides additional disk storage for guests(DomU), especially to crea
 # Containers
 
 ## Comparison of containers vs. VMs
+__VMs__ allowing physical machines to run multiple operating systems and multiple isolated apps, it uses the physical machine's underlying infrastructure through hypervisor that imitates dedicated hardware. 
+
+__Containers__ allows developers to minimize the resources they need by only packaging an application and its exact dependencies. Instead of running on a hypervisor the containers run on top of a container runtime environment which is installed on an operating system. While VMs use virtualized hardware, containers use underlying resources of the host operating system.
+
 ## Container images
+
+
 ## Image creation
+
+
 ## Image repositories
+
+
 ## Volumes and bind mounts
+
+
 ## Networking in Docker
+
+
 ## Docker Compose
+
+
 ## Docker Swarm
+
+
 ## Kubernetes components
+
+
 ## Kubernetes pods
+
+
 ## Kubernetes service objects
+
+
 ## Service deployments with containers
+
