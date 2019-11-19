@@ -31,3 +31,14 @@ Hosted hypervisor requires admins to install an OS on hardware first.
 * Examples: VMware Workstation, VirtualBox
 
 ## 3. Components that comprise a guest VM
+1. A “disk” for the guest system(Logical volume)
+2. An operating system kernel for the hypervisor to run(Ubuntu installer)
+3. A configuration file(vm01.cfg)
+
+## 4. VM images
+VM image, a reusable resource that we use to create virtual instances.
+
+## 5. Dom0 and DomU guests
+* __Dom0__ Dom0 is a management interface that typically runs a Linux OS and works with the hypervisor and its guest domains. It started as soon as a Xen host is booted. It has direct access to the physical hardware and has native drivers for it. It then presents simplified abstract drivers to DomU guests.
+* __DomU__ is regular guests run in unprivileged domains.
+
