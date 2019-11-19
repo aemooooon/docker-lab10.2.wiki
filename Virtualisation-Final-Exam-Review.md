@@ -45,14 +45,18 @@ VM image is a reusable resource that we use to create virtual instances.
 * __DomU__ is regular guests run in unprivileged domains.
 
 ## Networking for Xen guests
-
+There are three ways to provide networking to guests. Bridged networking, Routing, NAT. Bridged networking is the default.
 
 ## Backend and frontend network drivers
+The Backend network driver usually resides in the backend domain(typically Dom0), and the Frontend network driver resides int he frontend domain(typically DomU). They create a similar pair of devices for each virtual network interface.
 
 ## Bridged vs. routed networking
+Bridged is the default Xen configuration that uses bridging within the backend domain (typically domain 0) to allow all domains to appear on the network as individual hosts. The backend virtual network devices are added to this bridge along with a physical Ethernet device to provide connectivity off the host
+
+In a routed network configuration a point-to-point link is created between the backend domain (typically domain 0) and each domU virtual network interface. Because routes are created dynamically as domains are created it is usually necessary for each guest network interface to have a known static IP address.
 
 ## Volumes
-Volume provides additional disk storage for guests(DomU), especially to create storage options not linked to a particular guest instance.
+The volume provides additional disk storage for guests(DomU), especially to create storage options not linked to a particular guest instance.
 
 # Managed cloud services
 
