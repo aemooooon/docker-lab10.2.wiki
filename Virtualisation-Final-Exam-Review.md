@@ -91,10 +91,22 @@ __VMs__ allowing physical machines to run multiple operating systems and multipl
 __Containers__ allows developers to minimize the resources they need by only packaging an application and its exact dependencies. Instead of running on a hypervisor the containers run on top of a container runtime environment which is installed on an operating system. While VMs use virtualized hardware, containers use underlying resources of the host operating system.
 
 ## Container images
-
+A container image is an unchangeable, static file that includes executable code so it can run an isolated process on information technology (IT) infrastructure. The image is comprised of system libraries, system tools, and other platforms settings
 
 ## Image creation
+* FROM — this initializes a new build stage and sets the Base Image for subsequent instructions. As such, a valid Dockerfile must start with FROM instruction.
+* RUN — will execute any commands in a new layer on top of the current image and commit the results. The resulting committed image will be used for the next step in the Dockerfile.
+* ENV — sets the environment variable <key> to the value <value>. This value will be in the environment for all subsequent instructions in the build stage and can be replaced inline in many as well.
+* EXPOSE — informs Docker that the container listens on the specified network ports at runtime. You can specify whether the port listens on TCP or UDP, and the default is TCP if the protocol is not specified. This makes it possible for the host and the outside world to access the isolated Docker Container
+* VOLUME — creates a mount point with the specified name and marks it as holding externally mounted volumes from the native host or other containers.
+* WORKDIR - create the app directory for inside the Docker image
+* COPY - copy from somewhere into the root of the somewhere
+* CMD - define the command to run the app
 
+Notes: Docker RUN vs CMD vs ENTRYPOINT
+* RUN executes command(s) in a new layer and creates a new image. E.g., it is often used for installing software packages.
+* CMD sets default command and/or parameters, which can be overwritten from command line when docker container runs.
+* ENTRYPOINT configures a container that will run as an executable.
 
 ## Image repositories
 
