@@ -1,6 +1,6 @@
 # Virtual machines and hypervisors
 
-## 1. Comparison of emulation, full virtualization, paravirtualization
+## Comparison of emulation, full virtualization, paravirtualization
 ### Emulation
 Emulation is where the hypervisor emulates a certain piece of hardware that it presents to the guest VM, regardless of what the actual physical hardware is. 
 * Advantages: portable, widest hardware compatibility. 
@@ -19,7 +19,7 @@ Paravirtualization does not need to simulate the hardware for the virtual machin
 Xen could be both Full or Para depends on the hypervisor whether modified.
 Operating system-level virtualization also knowns as “containerization”. 
 
-## 2. Hosted and bare-metal virtualization
+## Hosted and bare-metal virtualization
 ### Bare-metal virtualization hypervisors
 Bare-metal does not require admins to install a server OS first which means the hypervisor has direct access to hardware resources.
 * Advantages: high performance, scalability, and stability
@@ -32,25 +32,25 @@ Hosted hypervisor requires admins to install an OS on hardware first.
 * Disadvantages: worse performance than Bare-metal
 * Examples: VMware Workstation, VirtualBox
 
-## 3. Components that comprise a guest VM
+## Components that comprise a guest VM
 1. A “disk” for the guest system(Logical volume)
 2. An operating system kernel for the hypervisor to run(Ubuntu installer)
 3. A configuration file(vm01.cfg)
 
-## 4. VM images
+## VM images
 VM image, a reusable resource that we use to create virtual instances.
 
-## 5. Dom0 and DomU guests
+## Dom0 and DomU guests
 * __Dom0__ Dom0 is a management interface that typically runs a Linux OS and works with the hypervisor and its guest domains. It started as soon as a Xen host is booted. It has direct access to the physical hardware and has native drivers for it. It then presents simplified abstract drivers to DomU guests.
 * __DomU__ is regular guests run in unprivileged domains.
 
-## 6. Networking for Xen guests
+## Networking for Xen guests
 
-## 7. Backend and frontend network drivers
+## Backend and frontend network drivers
 
-## 8. Bridged vs. routed networking
+## Bridged vs. routed networking
 
-## 9. Volumes
+## Volumes
 
 
 # Managed cloud services
