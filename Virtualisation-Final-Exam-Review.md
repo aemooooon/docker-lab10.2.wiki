@@ -150,7 +150,23 @@ Worker nodes run the tasks dispatched from manager nodes. Out of the box, every 
 As a task is a pretty atomic unit swarms use a bigger abstraction, called a service as a building block. Services defined which tasks are executed on your nodes. Each service consists of a container image and a series of commands to execute inside one or more containers on the nodes. You can run services in a number of modes
 
 ## Kubernetes components
+* Master Components
+  - kube-apiserver
+  - etcd
+  - kube-scheduler
+  - kube-controller-manager
+  - cloud-controller-manager
 
+* Node Components
+  - kubelet
+  - kube-proxy
+  - Container Runtime
+
+* Addons
+  - DNS
+  - Web UI(Dashboard)
+  - Container Resource Monitoring
+  - Cluster-level Logging
 
 ## Kubernetes pods
 
