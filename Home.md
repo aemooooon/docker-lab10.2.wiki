@@ -1,3 +1,5 @@
+# Virtual machines and hypervisors
+
 ## 1. Comparison of emulation, full virtualization, paravirtualization
 ### Emulation
 Emulation is where the hypervisor emulates a certain piece of hardware that it presents to the guest VM, regardless of what the actual physical hardware is. 
@@ -42,3 +44,36 @@ VM image, a reusable resource that we use to create virtual instances.
 * __Dom0__ Dom0 is a management interface that typically runs a Linux OS and works with the hypervisor and its guest domains. It started as soon as a Xen host is booted. It has direct access to the physical hardware and has native drivers for it. It then presents simplified abstract drivers to DomU guests.
 * __DomU__ is regular guests run in unprivileged domains.
 
+## 6. Networking for Xen guests
+
+## 7. Backend and frontend network drivers
+
+## 8. Bridged vs. routed networking
+
+## 9. Volumes
+
+
+# Managed cloud services
+
+## Pros and cons of managed services vs. self-hosting
+## Operational consequences of cloud services
+## Networking of cloud-hosted VMs
+## Floating IP addresses
+## Cloud service APIs and SDKs
+## OpenStack’s Python SDK
+## Terraform
+
+# Containers
+
+## Comparison of containers vs. VMs
+## Container images
+## Image creation
+## Image repositories
+## Volumes and bind mounts
+## Networking in Docker
+## Docker Compose
+## Docker Swarm
+## Kubernetes components
+## Kubernetes pods
+## Kubernetes service objects
+## Service deployments with containers
