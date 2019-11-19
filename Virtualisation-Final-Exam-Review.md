@@ -61,12 +61,27 @@ The volume provides additional disk storage for guests(DomU), especially to crea
 # Managed cloud services
 
 ## Pros and cons of managed services vs. self-hosting
+
+
 ## Operational consequences of cloud services
+
+
 ## Networking of cloud-hosted VMs
+
+
 ## Floating IP addresses
+
+
 ## Cloud service APIs and SDKs
+
+
 ## OpenStack’s Python SDK
+
+
 ## Terraform
+1. Terraform is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing and popular service providers as well as custom in-house solutions. 
+2. The infrastructure Terraform can manage includes low-level components such as compute instances, storage, and networking, as well as high-level components such as DNS entries, SaaS features, etc. 
+3. Terraform generates an execution plan describing what it will do to reach the desired state, and then executes it to build the described infrastructure. As the configuration changes, Terraform is able to determine what changed and create incremental execution plans which can be applied.
 
 # Containers
 
