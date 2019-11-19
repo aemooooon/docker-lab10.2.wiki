@@ -1,4 +1,4 @@
-## Comparison of emulation, full virtualization, paravirtualization
+## 1. Comparison of emulation, full virtualization, paravirtualization
 ### Emulation
 Emulation is where the hypervisor emulates a certain piece of hardware that it presents to the guest VM, regardless of what the actual physical hardware is. 
 * Advantages: portable, widest hardware compatibility. 
@@ -14,4 +14,18 @@ Paravirtualization does not need to simulate the hardware for the virtual machin
 * Advantages: good image portability, access hardware directly
 * Disadvantages: complex driver architecture, compatibility is limited by the vendors
 
+Xen could be both Full or Para depends on the hypervisor whether modified.
 Operating system-level virtualization also knowns as “containerization”. 
+
+## 2. Hosted and bare-metal virtualization
+### Bare-metal virtualization hypervisors
+Bare-metal does not require admins to install a server OS first which means the hypervisor has direct access to hardware resources.
+* Advantages: high performance, scalability, and stability
+* Disadvantages: hardware support more limited
+* Examples: VMware ESX AND ESXi, Microsoft Hyper-V, Citrix Systems XenServer
+
+### Hosted virtualization hypervisors
+Hosted hypervisor requires admins to install an OS on hardware first.
+* Advantages: better hardware compatibility
+* Disadvantages: worse performance than Bare-metal
+* Examples: VMware Workstation, VirtualBox
